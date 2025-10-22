@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TugasLengkap</string>
+    <string name="promosi_spesial">Promosi Spesial</string>
+    <string name="artikel_terbaru">Artikel Terbaru</string>
+
+    <string name="judul_artikel_1">Belajar setOnClickListener di Kotlin</string>
+    <string name="deskripsi_artikel_1">Ini adalah cara modern dan direkomendasikan untuk menangani event klik secara terprogram dari file Kotlin.</string>
+
+    <string name="judul_artikel_2">Mengenal Atribut onClick di XML</string>
+    <string name="deskripsi_artikel_2">Ini adalah cara lama yang mendeklarasikan fungsi klik langsung dari file layout XML.</string>
+
+    <string name="tombol_via_kotlin">Buka Detail (dari Kotlin)</string>
+    <string name="tombol_via_xml">Buka Detail (dari XML)</string>
+
+    <string name="halaman_detail_title">Selamat Datang di Halaman Detail!</string>
+
+
+        <string name="halaman_detail_det">Anda Berhasil Pindah Halaman!</string>
+        <string name="tombol_kembali">Kembali ke Halaman Utama</string>
+</resources>
